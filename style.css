@@ -1,0 +1,21 @@
+:root { --bg: #fff; --fg: #111; --muted: #6e6e73; --line: #e5e5ea; --link: #0a58ca; }
+@media (prefers-color-scheme: dark) { :root { --bg: #000; --fg: #f2f2f7; --muted: #98989f; --line: #2c2c2e; --link: #64a8ff; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+main { max-width: 680px; margin: 0 auto; padding: 56px 20px 72px; }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1 { font-size: 34px; line-height: 1.15; letter-spacing: -0.02em; margin: 0 0 8px; }
+h2 { font-size: 21px; margin: 40px 0 12px; }
+h3 { font-size: 18px; margin: 0 0 4px; }
+p, ul { margin: 0 0 14px; }
+ul { padding-left: 22px; }
+li { margin-bottom: 6px; }
+.lede { color: var(--muted); font-size: 19px; }
+.product { padding: 20px 0; border-top: 1px solid var(--line); }
+.product p { margin: 0; }
+.product .links { margin-top: 8px; font-size: 15px; }
+.updated { color: var(--muted); font-size: 15px; }
+.back { display: inline-block; margin-bottom: 28px; font-size: 15px; }
+footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
+.product .links a { white-space: nowrap; }
